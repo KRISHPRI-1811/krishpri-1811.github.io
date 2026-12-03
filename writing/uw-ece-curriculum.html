@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Making the Most of the UW ECE Curriculum — Prithvi Krishnaswamy</title>
+<meta name="description" content="Why more flexibility doesn't necessarily make for a better engineering education: a look at UW's move from the BSEE concentrations to the BSECE, and how to navigate it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div class="grain"></div>
+
+  <nav class="topnav">
+    <a class="topnav-logo" href="../index.html#top">PK</a>
+    <div class="topnav-links">
+      <a href="../index.html#writing">← back to writing</a>
+    </div>
+  </nav>
+
+  <main class="article-wrap">
+
+    <header class="article-header">
+      <p class="role">essay</p>
+      <h1 class="article-title">Making the Most of the UW ECE Curriculum</h1>
+      <p class="article-subtitle">Why more flexibility doesn't necessarily make for a better engineering education.</p>
+    </header>
+
+    <article class="article-body">
+
+      <p>I've become increasingly skeptical of the idea that giving engineering students more flexibility automatically produces better engineers.</p>
+
+      <p>I studied Power Electronics and Drives at the University of Washington under the old concentration system. Between building power converters, working on student engineering teams, and doing hardware development in industry, I've come to appreciate how much of engineering depends on knowledge whose importance you can't recognize until you actually need it. A power converter looks like a handful of switches, inductors, capacitors, and control circuits. Understanding why it behaves the way it does takes circuit theory, semiconductor physics, electromagnetism, feedback control, and energy systems. Some of those subjects felt tangential when I first took them. They only made sense later, in the middle of a hard design problem.</p>
+
+      <p>That's what bothers me about UW's new curriculum. <strong>We're increasingly asking students to decide what knowledge is worth acquiring before they've developed enough expertise to understand why that knowledge matters.</strong></p>
+
+      <p>The old system wasn't perfect, and parts of the new one are genuine improvements. But the interesting thing is that UW's own curriculum committee records show faculty grappling with many of the same problems.</p>
+
+      <h2 id="what-changed">UW traded concentrations for flexibility.</h2>
+
+      <p>It's worth separating two events that often get blurred together. On September 16, 2018, UW's Department of Electrical Engineering <a href="https://www.ece.uw.edu/spotlight/electrical-engineering-celebrates-new-name-department-of-electrical-computer-engineering/" target="_blank" rel="noopener">became the Department of Electrical &amp; Computer Engineering</a>. That was a rename. The department kept its Electrical Engineering degrees, and the Allen School kept offering Computer Engineering and Computer Science. Given how intertwined EE and computing had already become, it made sense.</p>
+
+      <p>The bigger change came in April 2022, when UW ECE <a href="https://www.ece.uw.edu/spotlight/bsece/" target="_blank" rel="noopener">announced the BSECE</a> as a response to neural engineering, sustainable energy, quantum computing, data science, photonics, and nanotechnology. It started admitting students that autumn. Autumn 2023 was the last BSEE admission cycle, and by autumn 2024 the BSECE was the only undergraduate degree on offer. Associate Chair for Education Payman Arabshahi summed it up in three words: flexibility, versatility, and adaptability.</p>
+
+      <p>The reasoning was understandable. A student interested in robotics might want controls, embedded systems, electronics, and machine learning without finishing a whole concentration in any one of them. The department wanted a curriculum that could follow new technology without inventing a new concentration every time, and that could respond to student demand and make minors and double degrees easier. These are legitimate goals.</p>
+
+      <p>But the redesign changed something more consequential than the number of electives. It changed who decides what counts as a complete electrical engineering education.</p>
+
+      <p>Under the BSEE, students picked a technical concentration of roughly 24–40 credits: Digital VLSI, Integrated Systems, Communications, Controls, Embedded Computing Systems, Sustainable Power Systems, Power Electronics and Drives, and a few others. These weren't lists of suggested electives. They were sequences. Power Electronics and Drives, for example, ran through EE 331 (devices and circuits), EE 351 (energy systems), EE 447 (control systems), EE 452 (power electronics design), EE 453 (electric drives), EE 454 (power systems), and EE 458 (power electronics controls). Semiconductor devices feed into power conversion, control theory feeds into converter control, and energy conversion extends into electric machines. A student didn't need to understand on day one why drives belonged next to converter design. The curriculum had already made that judgment.</p>
+
+      <p><strong>A good concentration doesn't just tell you which courses to take. It introduces you to a discipline's intellectual structure</strong>, and most of that structure is hard to see from the outside.</p>
+
+      <p>The BSECE keeps a common core but replaces mandatory concentrations with optional pathways. Students entering from autumn 2025 need a 22–24 credit ECE core, 39 credits of advanced ECE electives (at least 20 of them 400-level EE), and a separate 4–8 credit capstone. Pathways in Integrated Systems, Embedded Systems, Control Systems, Machine Learning, Microelectronics, Sustainable Energy Systems, Computer Architecture, and more are suggestions, not requirements. Students can build their own selections entirely.</p>
+
+      <p>Some requirements moved, too. EE 233: Circuit Theory was mandatory under the BSEE. Under the BSECE, it's an allowable elective. MATH 224, PHYS 123, and CHEM 142 were each explicitly required; now students pick two courses from a group that also includes some biology. The new core still has EE 215, EE 242, EE 271, EE 280, calculus, differential equations, linear algebra, and physics. It isn't devoid of fundamentals. But there's an important difference between letting students specialize after mastering a foundation and letting them decide which foundations they need. The former asks for disciplinary judgment from faculty. The latter increasingly asks for it from students.</p>
+
+      <h2 id="choosing">You can't choose what you don't yet understand.</h2>
+
+      <p>One of the most counterintuitive things about education is that you often can't recognize the value of a subject until you've already studied it.</p>
+
+      <p>Take electromagnetics. To an undergrad who wants to design electronics, Maxwell's equations look unnecessarily theoretical. SPICE simulates circuits, and semiconductor companies publish detailed app notes. Then you run into high-frequency converters, PCB parasitics, transformer design, EMI, or high-speed signal integrity, and the simple circuit models stop working. Current paths, distributed capacitance, leakage inductance, and return-current geometry start determining how the system behaves. You find out that electromagnetics was never an abstract distraction. It was the physics underneath circuit theory.</p>
+
+      <p>Controls is the same story. Transfer functions and root locus feel like exercises until you're designing a DC-DC converter and loop stability, phase margin, and transient response become very real problems.</p>
+
+      <p>Learning to use a tool is useful. Understanding the physics and math underneath it tells you when the tool's assumptions stop holding. A student picking courses by immediate interest may never run into some of these subjects, not because they can't handle them, but because they haven't yet hit the situations that make them obviously important. Faculty who have spent years in a discipline know which concepts keep showing up in advanced problems. Students still exploring engineering usually don't. A highly flexible curriculum hands more of that call to the students anyway.</p>
+
+      <p>I think that's a questionable tradeoff.</p>
+
+      <h2 id="breadth">Breadth isn't the same as depth.</h2>
+
+      <p>Imagine a student who takes intro machine learning, embedded systems, computer architecture, digital design, and quantum technologies. Each is legitimate, and each could start a valuable specialization. But one course in each of five disciplines doesn't add up to an integrated understanding of any of them. You can pick up the vocabulary and applications without the mathematical, physical, or computational depth needed to work independently on hard problems.</p>
+
+      <p>This is especially tempting when courses get picked by what's exciting right now. AI accelerators are hot, so you take computer architecture. Robotics is hot, so you take embedded systems. The problem is that the most valuable parts of an engineering education are usually the least glamorous. Nobody markets circuit theory as the next technological revolution, and differential equations aren't fashionable. They still underpin huge parts of the hardware industry.</p>
+
+      <p><strong>The age of a technical subject is not a measure of its obsolescence.</strong> If you really understand semiconductor physics, you can apply it to CMOS, SiC, GaN, and photodetectors. If you understand control theory, you can apply it to drives, aircraft, converters, and robots. If you understand digital logic and architecture, you can reason about processors long after a particular instruction set or AI model has moved on. The strongest fundamentals are valuable because they generalize. A curriculum built around contemporary choices can quietly encourage students to chase applications before they understand the mechanisms.</p>
+
+      <h2 id="availability">Course schedules shape what students study.</h2>
+
+      <p>The pathway model assumes students can freely combine courses according to their interests. But courses don't live in an abstract catalog. They have prerequisites, enrollment caps, instructors, and schedules. Some run every quarter. Some run once a year behind a long prerequisite chain.</p>
+
+      <p>UW's faculty noticed this. In the <a href="https://peden.ece.uw.edu/academic-ops/wp-content/uploads/sites/5/2025/02/UECC_Minutes_2024_10_04.pdf" target="_blank" rel="noopener">October 4, 2024 Undergraduate Electives Committee meeting</a>, members noted that embedded and computing were the most accessible pathways from a student's perspective, simply because their courses were offered so often. They discussed adding more offerings of introductory 400-level courses and finding better ways to expose students to less prominent pathways.</p>
+
+      <p>That creates a feedback loop. Students take what fits their schedules. Those courses fill up, which justifies offering them again. Less frequent courses get harder to reach, which suppresses demand for them. The ability to adjust offerings based on enrollment was one of the selling points of the BSECE, but enrollment isn't a reliable measure of educational importance. A course might be under-enrolled because of hard prerequisites, an awkward schedule, or a discipline students haven't encountered yet. None of that says one field is better than another. It just means <strong>student demand and educational value are different things</strong>, and a curriculum that responds strongly to one has to be careful not to neglect the other.</p>
+
+      <h2 id="faculty">The faculty have noticed.</h2>
+
+      <p>The most revealing part of this story is in the department's own <a href="https://peden.ece.uw.edu/academic-ops/curriculum-committee/curriculum-committee-agenda/" target="_blank" rel="noopener">curriculum committee minutes</a>, which are public. They give a much more honest picture of how the curriculum is evolving than any press release.</p>
+
+      <p>On November 1, 2024, the Undergraduate Electives Committee considered adding EE 233 back into the BSECE core. The <a href="https://peden.ece.uw.edu/academic-ops/wp-content/uploads/sites/5/2025/02/UECC_Minutes_2024_11_01.pdf" target="_blank" rel="noopener">minutes</a> record that many faculty considered circuit theory important for every ECE student, that students themselves were surprised it wasn't required, and, most tellingly, that newer faculty were seeing students arrive in upper-level courses without enough EE 233 background. The committee approved adding it to the core for students entering in autumn 2025. As of November 2026, though, the published BSECE requirements still list EE 233 as an elective.<sup><a href="#fn1" id="fnref1">[1]</a></sup> Either way, the discussion says a lot. This isn't an abstract disagreement about educational philosophy. It's instructors reporting that students don't have the knowledge their courses assume, in one of the most foundational subjects in electrical engineering.</p>
+
+      <p>The October 2024 meeting surfaced another issue. Under the earlier rules, a student could satisfy the entire 20-credit 400-level EE requirement with 6 credits of undergraduate research (EE 499), 3 of teaching engineering (EE 406), 1 of a leadership seminar (EE 492), 2 of entrepreneurial design (EE 496), and 8 of the ENGINE capstone (EE 497/498). None of those are unimportant. Research and capstones can be some of the hardest technical work a student does. But they aren't substitutes for structured coursework in circuit design, electromagnetics, power conversion, controls, or devices, and their content varies a lot. The committee voted to separate capstone credits from the advanced elective requirement, and that change is now in place for students starting in autumn 2025. Credit requirements are proxies for learning, and if the rules don't distinguish between kinds of experience, students can satisfy the accounting without getting the knowledge. The department found the loophole and closed it, which is good, and also evidence that a flexible curriculum is harder to design than it looks.</p>
+
+      <p>Then there's accreditation. The <a href="https://peden.ece.uw.edu/academic-ops/wp-content/uploads/sites/5/2025/05/CC_Minutes_2025_04_08.pdf" target="_blank" rel="noopener">April 8, 2025 Curriculum Committee minutes</a> describe how curriculum changes, including a new programming sequence, had dropped the ABET engineering-credit count to 65 when EE 393 was excluded. The committee weighed adding core courses, adding general engineering electives, or raising advanced ECE electives from 36 to 39 credits, and chose the last option, partly because more mandatory courses would strain staffing and make life hard for transfer students on a two-year timeline. This was a credit-accounting problem, not a measurement of student competence. But it shows how the constraints interact: the department wants flexibility, ABET sets minimums, faculty have to staff courses, transfer students need feasible schedules, and graduates still have to be ready for industry and grad school. Solving one problem creates another. The curriculum is an engineering system in its own right.</p>
+
+      <h2 id="old-system">The old system wasn't perfect either.</h2>
+
+      <p>I've been fairly critical so far, so it's worth asking whether the old concentrations actually solved these problems. Mostly, they didn't.</p>
+
+      <p>Concentrations could be needlessly restrictive. A student interested in power-management ICs needs power conversion, feedback control, devices, analog circuits, transistor-level IC design, and maybe digital control. Under the BSEE those were split across Power Electronics and Drives, Integrated Systems, and other areas, and finishing all of it in a normal schedule was hard. You might have to choose between getting stronger in power electronics and getting the analog IC background PMIC design really needs. That's an artificial split from the point of view of the actual engineering problem. Robotics has the same issue. The BSECE makes these combinations easier, and that's a real advantage.</p>
+
+      <p>Concentrations also didn't guarantee understanding. You can memorize equations, pass exams, and forget most of it. Someone can finish an electric drives sequence without a strong intuition for machines, while a student building a robot on their own time learns far more. Concentrations guaranteed exposure, not mastery. Design-build teams, labs, research, and internships are often what make classroom concepts click.</p>
+
+      <p>The old BSEE wasn't uniformly comprehensive either. EE 233 was required, but advanced electromagnetics and device physics depended on your concentration, so not every BSEE graduate got equally deep first-principles preparation. Its real strength was enforcing <strong>depth within a chosen area</strong>, not making everyone an expert in everything. There was even a student-designed concentration option. The difference was that departures from the prescribed path got reviewed by faculty and advisors.</p>
+
+      <p>And rigid sequences have real costs. Advanced hardware courses need labs, equipment, software, and specialized faculty, and some attract few students. Transfer students suffer most when prerequisite chains outrun their time at UW. The department raised exactly this in its <a href="https://peden.ece.uw.edu/academic-ops/wp-content/uploads/sites/5/2025/02/UECC_Minutes_2024_10_18.pdf" target="_blank" rel="noopener">October 18, 2024 meeting</a> while considering stronger prerequisites for EE 452: Power Electronics Design. More preparation might improve readiness but could lock capable students out of the material. The new model gives the department room to manage those tradeoffs, and that has institutional value even if it adds educational risk.</p>
+
+      <p>To its credit, UW hasn't treated the BSECE as finished. Capstones are now separate from advanced electives. EE 233 is being reconsidered. Advanced electives went from 36 to 39 credits. New courses in machine learning, robotics and controls, and a controls lab have been added, along with revisions to analog, integrated systems, power electronics, and device courses. The October 2024 records also describe a goal of building a stronger progression through the curriculum, with attention to what students, industry, and grad schools expect. I find that encouraging. An engineering education depends on how courses connect, not just on the courses themselves. Still, offering excellent classes isn't the same as making sure the students who need them take them. The BSECE is young, and there isn't public evidence yet that its graduates are weaker than BSEE graduates. There are reasons to worry about its structure, which is different from proving it has already hurt outcomes.</p>
+
+      <h2 id="advice">Work backward from a problem.</h2>
+
+      <p>So what should a student entering UW ECE actually do? The most important thing is to distinguish between <strong>using the curriculum's flexibility</strong> and <strong>letting that flexibility decide your education</strong>.</p>
+
+      <p>Don't pick courses just because they appear under a pathway with the right-sounding name. The current Sustainable Energy Systems pathway, for example, emphasizes energy systems, renewables integration, grid operations, and power-system dynamics, and lists EE 447, EE 452, and EE 458 only as additional enrichment. That's useful material, but it isn't the same trajectory as the old Power Electronics and Drives concentration. If you want to design high-frequency converters, PMICs, or motor drives, you need to know which combinations of courses actually build that knowledge. Likewise, a digital design capstone alone isn't preparation for transistor-level VLSI work.</p>
+
+      <p>Instead, start with a technical problem and work backward. Want to design a DC-DC converter? You need circuits, semiconductor switching, passives, energy conversion, feedback, and physical implementation. A processor? Digital logic, architecture, memory systems, HDLs, verification, and implementation constraints. A robotics actuator? Some mix of machines, controls, power electronics, sensing, and embedded systems. Once the dependencies are clear, the course sequence mostly falls out. That doesn't mean committing to a career at eighteen. It means letting curiosity eventually pull you deeper into something instead of cycling through intro courses forever.</p>
+
+      <p>Don't skip foundational courses just because they're no longer required. If a course introduces ideas that keep showing up in the advanced subjects you care about, it's probably worth taking. There's a reason transistor modeling, differential equations, circuit theory, and electromagnetics keep appearing no matter how much technology changes.</p>
+
+      <p>Look beyond coursework, too. Some of the most valuable parts of my education came from physical hardware, where theory eventually collides with measurement. A converter that's perfect in simulation will ring, overheat, oscillate, or fail on a real PCB. A robot will expose timing, sensing, and power-delivery problems no single course covers. Those experiences show you which fundamentals you understand and which ones you only recognize from a textbook. But hands-on work is best paired with depth. Building without understanding becomes trial and error, and theory without application is hard to use. The learning happens where the two meet.</p>
+
+      <p>Finally, take prerequisite planning seriously. An optional pathway isn't a promise its courses will be offered when you want them, and UW says outright that some pathway courses are constrained. For specialized hardware subjects, planning your chain early can be the difference between reaching an advanced design course and graduating before you ever get the chance. Not exciting advice, but consequential.</p>
+
+      <p>Part of the point of an undergraduate engineering education is to show students knowledge they wouldn't have recognized as important on their own. A student entering electrical engineering doesn't know the structure of the discipline yet. That's why they're there. The old concentrations, for all their rigidity, gave students intellectual continuity: you could pursue a discipline without first understanding everything it required. The BSECE's freedom is genuinely valuable for students with clear interests, strong mentors, and the initiative to build a coherent sequence. But those students would succeed under almost any reasonable curriculum. A good curriculum shouldn't just reward the students who already know how to navigate it. It should help the rest develop that judgment.</p>
+
+      <p><strong>Flexibility is valuable when it expands what someone with a strong foundation can do. It's much less valuable when it becomes a substitute for building that foundation.</strong> The goal isn't to assemble 180 credits from an interesting collection of subjects. It's to graduate with a way of thinking that will still be useful long after the technologies you studied have changed.</p>
+
+      <hr style="border:none;border-top:1px solid var(--border);margin:40px 0 20px;">
+
+      <p id="fn1" style="font-size:14px;"><a href="#fnref1">[1]</a> A committee vote isn't the same as a change to the official degree requirements, so I wouldn't assume the EE 233 proposal has taken effect. Throughout this piece, I've tried to keep what committees discussed or voted on separate from what appears in the published catalog.</p>
+
+      <h3 id="sources">Sources and further reading</h3>
+      <ul>
+        <li><a href="https://www.ece.uw.edu/spotlight/electrical-engineering-celebrates-new-name-department-of-electrical-computer-engineering/" target="_blank" rel="noopener">UW ECE: Electrical Engineering celebrates new name (Sept 2018)</a></li>
+        <li><a href="https://www.ece.uw.edu/spotlight/bsece/" target="_blank" rel="noopener">UW ECE: Launch of the BSECE program (Apr 2022)</a></li>
+        <li><a href="https://www.ece.uw.edu/academics/bachelor-of-science/bsee/degree-requirements/" target="_blank" rel="noopener">BSEE degree requirements</a> and <a href="https://peden.ece.uw.edu/undergrad-programs/bsee-major-concentration-areas/" target="_blank" rel="noopener">BSEE concentration descriptions</a></li>
+        <li><a href="https://www.ece.uw.edu/academics/bachelor-of-science/bsece/degree-requirements/" target="_blank" rel="noopener">BSECE degree requirements</a> and <a href="https://www.ece.uw.edu/academics/bachelor-of-science/bsece/pathways/" target="_blank" rel="noopener">BSECE pathways</a></li>
+        <li><a href="https://peden.ece.uw.edu/academic-ops/wp-content/uploads/sites/5/2025/02/UECC_Minutes_2024_10_04.pdf" target="_blank" rel="noopener">Undergraduate Electives Committee minutes, Oct 4, 2024</a></li>
+        <li><a href="https://peden.ece.uw.edu/academic-ops/wp-content/uploads/sites/5/2025/02/UECC_Minutes_2024_10_18.pdf" target="_blank" rel="noopener">Undergraduate Electives Committee minutes, Oct 18, 2024</a></li>
+        <li><a href="https://peden.ece.uw.edu/academic-ops/wp-content/uploads/sites/5/2025/02/UECC_Minutes_2024_11_01.pdf" target="_blank" rel="noopener">Undergraduate Electives Committee minutes, Nov 1, 2024</a></li>
+        <li><a href="https://peden.ece.uw.edu/academic-ops/wp-content/uploads/sites/5/2025/02/CC_Minutes_2025_02_11.pdf" target="_blank" rel="noopener">Curriculum Committee minutes, Feb 11, 2025</a></li>
+        <li><a href="https://peden.ece.uw.edu/academic-ops/wp-content/uploads/sites/5/2025/05/CC_Minutes_2025_04_08.pdf" target="_blank" rel="noopener">Curriculum Committee minutes, Apr 8, 2025</a></li>
+        <li><a href="https://peden.ece.uw.edu/academic-ops/curriculum-committee/curriculum-committee-agenda/" target="_blank" rel="noopener">UW ECE Curriculum Committee agenda and decision archive</a></li>
+      </ul>
+
+    </article>
+
+    <footer class="article-footer">
+      <p>Written by <a href="../index.html#top">Prithvi Krishnaswamy</a> · December 2026</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
